@@ -18,15 +18,6 @@ To format the project:
 pnpm format
 ```
 
-## Testing
-
-The project uses Vitest for testing with browser mode support:
-
-- Unit tests: `pnpm test`
-- Watch mode: `pnpm test:watch`
-- UI mode: `pnpm test:ui`
-- E2E tests: `pnpm test:e2e`
-
 ## Type Checking
 
 Run type checking with:
